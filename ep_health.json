@@ -4,11 +4,11 @@
   "failed_stage": null,
   "collection_status": "COMPLETE",
   "publication_status": "VERIFIED",
-  "build_id": "2026-12-09T09:25:31.685249-05:00",
-  "html_sha256": "0cf71fba858036664b65ba778b6d02ad595885124fa35f12d425e7164cef0fbb",
-  "public_verified_at": "2026-12-09T14:26:37.658726+00:00",
+  "build_id": "2026-12-09T09:36:04.973727-05:00",
+  "html_sha256": "5cde6ffef8666ffba816b50d50545485999d9878fcb956029776dd691d2c3bfe",
+  "public_verified_at": "2026-12-09T14:36:54.734528+00:00",
   "session": "2026-12-09",
-  "updated_at": "2026-12-09T14:26:39.840254+00:00",
+  "updated_at": "2026-12-09T14:36:56.843166+00:00",
   "open_time": "2026-12-09T09:30:00-05:00",
   "message": "Lista validada localmente e publicacao confirmada para o build atual.",
   "quality": {
@@ -296,5 +296,5 @@
     }
   },
   "public_verified_at_basis": "RELEASE_AUDIT_RECEIPT_MTIME_UTC",
-  "data_quality": "OBSERVATION_ONLY"
+  "data_quality": "PARTIAL"
 }
