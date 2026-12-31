@@ -1,7 +1,7 @@
 {
-  "build_id": "2026-12-30T09:36:05.411438-05:00",
-  "trade_date": "2026-12-30",
-  "data_status": "PARTIAL",
+  "build_id": "2026-12-30T19:56:05.053084-05:00",
+  "trade_date": "2026-12-31",
+  "data_status": "OBSERVATION_ONLY",
   "system": "EP_LONG_SHORT",
-  "html_sha256": "663fc65ddd3207d7cd77aefd35da8dfa674d2cfa8dae5e72755b5c797331ef20"
+  "html_sha256": "0ebfa0e4da6961a6843036982f5ba0a3c78696cb41f5abc9b526dc3001d8bbd3"
 }
